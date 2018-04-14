@@ -1,1 +1,1 @@
-See https://sematext.com/docs/integrations/node.js for more info.
+See https://sematext.com/docs/integration/node.js for more info.
